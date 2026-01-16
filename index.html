@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Download the Willy’s App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.koala.mobile.willys&hl=en_US";
+    } 
+    else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+      window.location.href = "https://apps.apple.com/us/app/willys-mexicana-grill/id6445898917";
+    } 
+    else {
+      window.location.href = "https://willys.com";
+    }
+  </script>
+</head>
+<body>
+</body>
+</html>
